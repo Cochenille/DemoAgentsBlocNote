@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bloc-notes</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <h1>Bloc-notes</h1>
+    <p id="compteur">0 note</p>
+  </header>
+
+  <main>
+    <form id="formulaire-note" autocomplete="off">
+      <label for="champ-titre">Titre</label>
+      <input id="champ-titre" name="titre" type="text" maxlength="80" required>
+
+      <label for="champ-contenu">Contenu</label>
+      <textarea id="champ-contenu" name="contenu" rows="4"></textarea>
+
+      <div class="actions-formulaire">
+        <button type="submit">Enregistrer</button>
+        <button type="button" id="bouton-annuler" hidden>Annuler</button>
+      </div>
+    </form>
+
+    <section id="liste-notes" aria-label="Liste des notes"></section>
+  </main>
+
+  <template id="gabarit-note">
+    <article class="note">
+      <div class="note-entete">
+        <h2 class="note-titre"></h2>
+        <span class="note-date"></span>
+      </div>
+      <p class="note-contenu"></p>
+      <div class="note-actions">
+        <button type="button" class="bouton-favori" title="Favori">★</button>
+        <button type="button" class="bouton-modifier">Modifier</button>
+        <button type="button" class="bouton-supprimer">Supprimer</button>
+      </div>
+    </article>
+  </template>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

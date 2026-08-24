@@ -1,0 +1,12 @@
+{
+  "name": "bloc-notes",
+  "version": "1.0.0",
+  "description": "Petit bloc-notes en JavaScript vanille — projet de départ des exercices.",
+  "type": "module",
+  "scripts": {
+    "start": "npx serve .",
+    "serve": "npx serve .",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}

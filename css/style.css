@@ -1,0 +1,148 @@
+/* Bloc-notes — styles */
+
+:root {
+  --encre: #0f172a;
+  --gris: #64748b;
+  --fond: #f8fafc;
+  --carte: #ffffff;
+  --accent: #0891b2;
+  --accent-pale: #cffafe;
+  --ambre: #f59e0b;
+  --bordure: #e2e8f0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0 auto;
+  max-width: 42rem;
+  padding: 1.5rem 1rem 4rem;
+  font-family: system-ui, sans-serif;
+  color: var(--encre);
+  background: var(--fond);
+}
+
+.entete {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  border-bottom: 2px solid var(--accent);
+  margin-bottom: 1.5rem;
+}
+
+.entete h1 {
+  font-size: 1.5rem;
+  margin: 0 0 0.5rem;
+}
+
+#compteur {
+  color: var(--gris);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+/* Formulaire */
+
+#formulaire-note {
+  background: var(--carte);
+  border: 1px solid var(--bordure);
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  display: grid;
+  gap: 0.5rem;
+}
+
+#formulaire-note label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--gris);
+}
+
+#formulaire-note input,
+#formulaire-note textarea {
+  font: inherit;
+  padding: 0.5rem;
+  border: 1px solid var(--bordure);
+  border-radius: 6px;
+}
+
+#formulaire-note input:focus,
+#formulaire-note textarea:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.actions-formulaire {
+  display: flex;
+  gap: 0.5rem;
+}
+
+button {
+  font: inherit;
+  padding: 0.4rem 0.9rem;
+  border-radius: 6px;
+  border: 1px solid var(--bordure);
+  background: var(--carte);
+  cursor: pointer;
+}
+
+button[type="submit"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+/* Notes */
+
+.note {
+  background: var(--carte);
+  border: 1px solid var(--bordure);
+  border-radius: 8px;
+  padding: 0.9rem 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.note.favori {
+  border-left: 4px solid var(--ambre);
+}
+
+.note-entete {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.note-titre {
+  font-size: 1.05rem;
+  margin: 0;
+}
+
+.note-date {
+  color: var(--gris);
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.note-contenu {
+  margin: 0.4rem 0 0.6rem;
+  white-space: pre-wrap;
+}
+
+.note-actions {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.note-actions button {
+  font-size: 0.85rem;
+  padding: 0.25rem 0.6rem;
+}
+
+.favori .bouton-favori {
+  background: var(--accent-pale);
+  border-color: var(--accent);
+}
